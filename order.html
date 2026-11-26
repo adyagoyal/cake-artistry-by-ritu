@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CakeArtistryByRitu</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400..700;1,400..700&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+     <header class="site-header">
+      <a href="index.html" class="logo">CAKEARTISTRYBYRITU</a>
+      <nav>
+        <a href="index.html">Home</a>
+
+        <a href="menu.html">Menu</a>
+
+        <a href="order.html" class="active-link">Pricing and Order</a>
+      </nav>
+    </header>
+    
+    <main>
+        <section>
+            <h1>Pricing Details</h1>
+            <div class="pricing-grid">
+                <div class="box pricing-grid">
+                    <h3>Cakes with Egg</h3>
+                    <p>₹1,200 / kg</p>
+                </div>
+                <div class="box pricing-grid">
+                    <h3>Eggless cakes</h3>
+                    <p>₹1,300 / kg</p>
+                </div>
+                <div class="box pricing-grid">
+                    <h3>Cupckes</h3>
+                    <p>₹70 / pc</p>
+                </div>
+            </div>
+            <div class="box notice-box">
+                <p>Theme Decoration: Extra charge as per deisgn</p>
+                <p>Advance Booking: 4-5 days prior booking required</p>
+            </div>
+        </section>
+
+        <section id="order" class="box">
+            <h2>Order Enquiry</h2>
+            <form id="orderForm">
+                <label for="customerName">Name</label>
+    <input id="customerName" type="text" required />
+
+    <label for="cakeCategory">Category</label>
+    <select id="cakeCategory">
+      <option value="Birthday Cakes">Birthday Cakes</option>
+      <option value="Anniversary Cakes">Anniversary Cakes</option>
+      <option value="Christmas Cakes">Christmas Cakes</option>
+      <option value="Custom celebration Cakes">Custom celebration cake</option>
+      <option value="Belgian Chocolate Cakes">Belgian chocolate Cakes</option>
+      <option value="Cupcakes">Cupcakes</option>
+    </select>
+
+    <label for="portion">Egg / Eggless &amp; Weight or Count</label>
+    <input
+      id="portion"
+      type="text"
+      placeholder="e.g. 1 kg Eggless or 12 Cupcakes"
+      required
+    />
+
+    <label for="eventDate">Event Date</label>
+    <input id="eventDate" type="date" required />
+
+    <label for="notes">Theme &amp; Extra Notes</label>
+    <textarea
+      id="notes"
+      rows="3"
+      placeholder="Mention theme decor (extra charge) or custom details"
+    ></textarea>
+
+    <label for="contactNumber">Contact No.</label>
+      <input
+        type="tel"
+        id="contactNumber"
+        name="contactNumber"
+        placeholder="10-digit mobile no."
+        pattern="[0-9]{10}"
+        maxlength="10"
+        required
+      />
+    <button type="submit">Submit Enquiry</button>
+    <p id="message"></p>
+  </form>
+        </section>
+    </main>
+     <footer class="site-footer">
+      <p>CakeArtistryByRitu • Bengaluru • 5–6 days prior booking</p>
+    </footer>
+
+   <script src="script.js"></script>
+</body>
+</html>
