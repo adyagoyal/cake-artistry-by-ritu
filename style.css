@@ -206,10 +206,13 @@ section {
 }
 
 .menu-card img {
-    width: 100%;
-    height: 350px;
-    object-fit: cover;
-    display: block;
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: contain;
+  object-position: center;
+  background-color: #F8EADC;
+  padding: 2px;
 }
 
 .menu-info {
